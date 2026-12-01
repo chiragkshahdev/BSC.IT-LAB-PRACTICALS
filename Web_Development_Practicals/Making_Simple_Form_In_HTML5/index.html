@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Making Simple Login Page</title>
+</head>
+<body>
+    <div>
+    <h1>Login Page</h1>
+    <form action="login.php" method="post"><br>
+        Username: <input type="text" name="user" required placeholder="Enter your username"><br><br>
+        E-Mial Id: <input type="email" name="email" required placeholder="Enter your email"><br><br>
+        Password: <input type="password" name="pass" required placeholder="Enter your password"><br><br>
+        Date Of Birth: <input type="date" name="DOB" required placeholder="Enter your date of birth"><br><br>
+        Gender: <input type="radio" name="gender" value="male" required> Male
+                <input type="radio" name="gender" value="female" required> Female <br><br>
+        City: <select name="City" required>
+              <option>Nallasopara</option>
+              <option>Virar</option>
+              <option>Vasai</option>
+              <option>Naigaon</option>
+              </select><br><br>    
+        Hobbies:<br>
+                  <input type="checkbox" name="Hobbies" value="Singing">Singing<br>
+                  <input type="checkbox" name="Hobbies" value="Dancing">Dancing<br>
+                  <input type="checkbox" name="Hobbies" value="Reading">Reading<br>
+                  <input type="checkbox" name="Hobbies" value="Writing">Writing<br>
+                  <input type="checkbox" name="Hobbies" value="Cooking">Cooking<br>
+                  <input type="checkbox" name="Hobbies" value="Coding">Coding<br><br>
+        Address: <textarea style="vertical-align: top;" name="Address" required placeholder="Enter your address" rows="4" cols="40"></textarea><br><br>         
+        Uplode Your Profile: <input type="file" name="Profile" required><br><br>
+                             <button type="submit">Register</button><br><br>          
+    </form>
+</div>
+</body>
+</html>
